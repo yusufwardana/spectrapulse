@@ -1,0 +1,10 @@
+{
+  "name": "SpectraPulse Live Audio Visualizer",
+  "description": "Professional real-time music visualizer and VJ performance suite with desktop audio capture, beat detection, custom logos, graphic layers, and high-FPS graphics.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
